@@ -17,7 +17,7 @@ ext install Alcash55.royaltytheme
 
 Then pick **King** from `Preferences: Color Theme` (`Ctrl+K Ctrl+T`).
 
-## Inspiration
+## Why this theme
 
 The colors of royalty during the 16th–19th centuries, when they signified:
 
